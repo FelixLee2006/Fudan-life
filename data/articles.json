@@ -1,0 +1,1695 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-13T00:23:45+08:00",
+    "source": "wechat2rss 公开 RSS + 微信搜索结果手动整理",
+    "articleCount": 112,
+    "accountCount": 9,
+    "policy": "仅保存标题、原文链接、日期、摘要与标签；不下载、不保存文章正文。"
+  },
+  "accounts": [
+    {
+      "id": "fudan-official",
+      "name": "复旦大学",
+      "description": "复旦大学官方微信平台，记录校园新闻、招生、学术与文化活动。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "校园",
+        "官方"
+      ],
+      "articles": [
+        {
+          "id": "fb4d7a27047edd44",
+          "title": "十岁了!这一年度盛会今日开幕",
+          "link": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651549362&idx=1&sn=8878cf1e7da4ce813be5bd028eafc603&chksm=bd5e91295497351925c6ee62f4c7eacd63a47fb8e9ff6bc11e0e460ed46c100a8909eaee0097#rd",
+          "date": "2026-12-11",
+          "summary": "今天(12月11日)上午第十届“一带一路”与全球治理国际学术论坛在复旦开幕围绕论坛主题“高质量共建与高水平开放:开创‘一带一路’新局面”国内外政商学界专家代表展开交流分享此次论坛由复旦大学主办复旦大学一带一路及全球治理研究院承办、校董企业瑞安集团捐赠支持中共中央对外联络部副部长金鑫,复旦大学党委副书记方明在会上致辞。复旦大学党委原书记、中国教育国际交流协会副",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "ba7476e690dfea0a",
+          "title": "聚焦国际传播与全球文明互鉴,复旦大学国际传播与全球领导力论坛举行",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxAvt*jX1rA9bIOFPxCml1-non2C2Hh5zTslxDDATfL0phMA4RABOavVhrbIL4PHb-lPxzs5s8tDRAOaSbF9B8cs&new=1",
+          "date": "2026-11-30",
+          "summary": "昨天(11月29日),复旦大学国际传播与全球领导力论坛在复旦大学光华楼举行。论坛由复旦大学国际传播与全球领导力学院主办,新闻学院、国际关系与公共事务学院、外国语言文学学院、国际文化交流学院、计算与智能创新学院共同承办。本次论坛以“国际传播与全球文明互鉴”为主题,汇聚来自高校、主流媒体、地方国际传播中心及出海企业等专家代表,围绕国际传播能力建设的理论与实践展开",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "e80d114a4b794fcc",
+          "title": "诺奖得主领衔,这一国际论坛在新加坡举行",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxB2MSKym04LxV4k3RcPcsPfQ3nocJ9FDSKhfEz8HL5BW-uHkyyw1cW5WYlzEEvcqGw6sm3CYjesWawN9dCVBLcc&new=1",
+          "date": "2026-11-14",
+          "summary": "当前,基础研究越来越依赖跨机构、跨国界的知识流动,人工智能与科学研究的深度融合,使得单一学科难以独立回答复杂科学问题。 11月13日,由复旦大学、新加坡南洋理工大学与上海东方菁汇亚太人才交流和发展中心联合主办的第三届相辉创新前沿国际论坛(以下简称“论坛”)在新加坡南洋理工大学举行。来自美国、英国、日本、奥地利、新加坡、中国等多个国家和地区的顶尖科学家与青年学",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "8b643e34e749884a",
+          "title": "你的复旦传奇,今日启航!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxAbrLhDoXwMCli5Sg31stgmBhDT3pbP9I25rm78nCcj5D2VNCAgeAiG2y4HDM7HRw2wvrrZnNapl6ithjZco-HE&new=1",
+          "date": "2026-09-06",
+          "summary": "光华灼灼,秋序初启 灿烂晨光遍染复旦园 今天(9月6日)上午 复旦大学2026级新生开学典礼 在光华楼前草坪举行 来自92个国家和地区的 1.8万余名新同学 汇聚光草,启航新程 朝光启序,青春昂扬 典礼正式开始前 热情的舞蹈伴随着嘹亮的歌声 点燃全场的气氛 复旦大学国标舞协 带来开场舞蹈表演 《歌舞青春》 (High School Musical) 热情奔放",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "书院"
+          ]
+        },
+        {
+          "id": "c42d91b321483b1b",
+          "title": "你好,新复旦人!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxD0FgsSe-D32K0gXKH39bpCymiMNbIfsoDsXaqGs6rcifq08fi2YNQrzrKZ6AdbbjoFHF88z3-hznZWYKFHsaro&new=1",
+          "date": "2026-08-30",
+          "summary": "NEW TERM 夏末风至,新序启章 今天(8月30日) 复旦迎来2026级本科新生 来自全国各地 和全球60多个国家的 5100余名本科新生 开启在复旦的新航程 欢迎你,新同学! 沐日月光华 赴此程新约 踏入复旦校园 新生姓名墙映入眼帘 来自天南海北的学子 在此相逢 漫步校园小路 吹散盛夏的燥热 也推开大学时光的大门 报到点位暖意融融 各院系志愿者们咨询答",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "志愿",
+            "国际"
+          ]
+        },
+        {
+          "id": "7c15a3a6ecaf0917",
+          "title": "这一站,威尼斯!YICGG2026正式开场",
+          "link": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651539951&idx=1&sn=d2a078dabe505c5cf31a8534aea34ec2&chksm=bd23f6593d6c5a29a87031695d2e8bfaa2ab44434758072db5de817486a50401a4034dfe10bb#rd",
+          "date": "2026-07-22",
+          "summary": "当青年智慧在千年水城激荡,将为文化遗产保护与文明永续发展注入怎样的治理新路径?当地时间7月21日,2026年“荣昶杯”青年全球治理创新设计大赛(YICGG2026)决赛在意大利威尼斯大学开幕。2015年YICGG曾亮相米兰世博会,意大利前总理莱塔(Enrico Letta)对赛事予以高度评价。时隔11年,大赛重返意大利,以“世界文化遗产与人类文明发展”为主题",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "国际"
+          ]
+        },
+        {
+          "id": "7a2968f27df65d7c",
+          "title": "到国际组织工作?这份复旦人的“通关秘籍”请查收",
+          "link": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651539859&idx=1&sn=e30c03ef1d00376347c1c08a65a15226&chksm=bd61b6146e6c9e1d9d69460b0730764f46f6e474eaf10550aaf3c67a244d620359ff984b2dac#rd",
+          "date": "2026-07-20",
+          "summary": "今天(7月20日)复旦大学国际关系与公共事务学院(以下简称“国务学院”)与国际劳工组织国际培训中心在联合国都灵校园签订谅解备忘录国务学院党委书记潘伟杰(中间)与国际劳工组织国际培训中心培训主任Andreas KLEMMER(右三)、发展投资处处长Joel ALCOCER(右二)签约并合影双方将推动国务学院学生赴国际组织实习合作开展各类青年培训项目与师资交流项",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "国际"
+          ]
+        },
+        {
+          "id": "ebc0d7099b8e6ac0",
+          "title": "复旦放暑期啦!一键get最全留校指南",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxB-pYPSz-0wvB4DA7gpiab57eWnbToxQhYQHZd1mJ0XEe718UcWSbgM*92nNB*CxhJTsEZNFnVvRpfvoQDWft*E&new=1",
+          "date": "2026-07-11",
+          "summary": "暑假正式启幕! 图书馆、食堂、校医院等公共空间 仍将持续为留校师生开放 各项校园服务也将 适配暑期节奏做出相应调整 校园切换“假期模式” 从日常三餐到出行保障 从科研学习到运动休闲 你想了解的暑期校园生活全攻略 我们都整理好了 —— 一键收藏这份《暑期复旦校园生活指南》 陪你安然度夏,安心留校! 《暑假复旦校园生活指南》 01 放假时间 校园生活 02 图书",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "通知",
+            "阅读"
+          ]
+        },
+        {
+          "id": "5772122213dcbb10",
+          "title": "复旦管院,迎来史上首位全球招聘院长!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxDWekIKm3rLf9Xg5YTFS*pZSV9g4KbRtjz88ODak1I3FZ-zYpKM*NwSFb23PsDhZQ9XKLN*VqrWjxJwhHvvr6l*&new=1",
+          "date": "2026-07-07",
+          "summary": "“商业不只是关于利润和效率, 也关于人、关于社会、关于未来” 2025年11月,一则面向海内外的“英雄帖”从复旦发出——复旦大学面向海内外公开选聘管理学院(简称“复旦管院”)院长。这也是复旦管院历史上首次公开招募院长。经过数月选拔,尘埃落定。曾就职于华盛顿大学奥林商学院的张付强教授脱颖而出,接棒执掌这所百年商科的传承与创新之地。 “管院属于每一个管院人,院长",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "通知"
+          ]
+        },
+        {
+          "id": "83724ccc90258024",
+          "title": "联合国支持的人工智能能力发展网络正式成立,中国这一中心牵头筹备",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=arqyvLNnYg*GAdg04KL9dIZsqst12ITD7qa*GUswDxDzmghCxSYHWzm1dbbzwkmD3JRCdsSuh0uFIUF8DnxKD3GJYYD4S4r0uog2D0r730ZPP7ebnfqvUBZb23*46cd9&new=1",
+          "date": "2026-07-06",
+          "summary": "当地时间7月5日 由联合国推动筹建的 全球人工智能能力发展网络 (Global Network of Centers for Exchange and Cooperation on AI Capacity Building,“AICDN”) 在瑞士日内瓦世界贸易组织大楼正式成立 这一网络汇集了来自非洲、亚洲、欧洲、 拉丁美洲和加勒比地区的 前沿人工智能中心",
+          "tags": [
+            "复旦",
+            "校园",
+            "官方",
+            "活动",
+            "国际"
+          ]
+        },
+        {
+          "id": "bd400bfd006fc88f",
+          "title": "优本扩容300人！2026复旦大学招生培养政策亮点发布",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzg3MjMwNTM4Ng==&mid=2247485189&idx=1&sn=24f80b9a73261a8af6f915d46326c677",
+          "date": "2026-06-18",
+          "summary": "2026年复旦大学本科招生有6大亮点：本科招生规模增加300人、全面实施AI-BEST课程体系、升级拔尖创新人才特区、院系内专业自由分流等。",
+          "tags": [
+            "复旦",
+            "招生",
+            "校园",
+            "教育",
+            "AI"
+          ]
+        },
+        {
+          "id": "61d311bbc8805b25",
+          "title": "发布31个重点方向！复旦“十五五”新文科建设这样干",
+          "link": "https://mp.weixin.qq.com/s?__biz=MjM5OTUwMzIwMQ==&mid=2651533461&idx=1&sn=cba24867f9525aedabdf75c891a1ba13",
+          "date": "2026-05-14",
+          "summary": "复旦大学召开“以‘三个创新’引领‘十五五’新文科建设推进会”，系统布局31个重点方向，面向时代需求推动文科守正创新。",
+          "tags": [
+            "复旦",
+            "文科",
+            "校园",
+            "教育",
+            "官方"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:44+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 1
+    },
+    {
+      "id": "fudan-zhaosheng",
+      "name": "复旦招生",
+      "description": "复旦大学本科招生办公室官方微信，发布招生政策、报考指南与专业介绍。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "招生",
+        "报考"
+      ],
+      "articles": [
+        {
+          "id": "91e18ad2bf29dc13",
+          "title": "你的复旦传奇,今日启航!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DT*qA9mqDfyl7VzO3U7MeqdQJnt4NnVZQCe-HEJ8Up**l6iJsxBhZp5NMbZcH-XcIhRsZynFlj3i*Oq7Chm*Nu9&new=1",
+          "date": "2026-09-06",
+          "summary": "光华灼灼,秋序初启 灿烂晨光遍染复旦园 今天(9月6日)上午 复旦大学2026级新生开学典礼 在光华楼前草坪举行 来自92个国家和地区的 1.8万余名新同学 汇聚光草,启航新程 朝光启序,青春昂扬 典礼正式开始前 热情的舞蹈伴随着嘹亮的歌声 点燃全场的气氛 复旦大学国标舞协 带来开场舞蹈表演 《歌舞青春》 (High School Musical) 热情奔放",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "书院",
+            "校园"
+          ]
+        },
+        {
+          "id": "e229b5dc4cad9bcb",
+          "title": "欢迎你,新复旦人!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DRovEg1ehc3hu5ox76IFWkvXF5ewAnJLyrUFb*IuXzKpbc6TjmuvxGRyu4jEzlkVPZS7OlnvzU9d1FK4*u9IGkG&new=1",
+          "date": "2026-08-30",
+          "summary": "NEW TERM 夏末风至,新序启章 今天(8月30日) 复旦迎来2026级本科新生 来自全国各地 和全球60多个国家的 5100余名本科新生 开启在复旦的新航程 欢迎你,新同学! 沐日月光华 赴此程新约 踏入复旦校园 新生姓名墙映入眼帘 来自天南海北的学子 在此相逢 漫步校园小路 吹散盛夏的燥热 也推开大学时光的大门 报到点位暖意融融 各院系志愿者们咨询答",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "志愿",
+            "国际"
+          ]
+        },
+        {
+          "id": "57d5eaf984fe22dd",
+          "title": "给考生的情书!从2020年开始的复旦来信,你收到过吗",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DSMIaWbiekmPAYgmQ1uXDqCP*vkG1nGqCp2fxGAjQ8-*oIqgLYBNNj8pCJ*9th7GBM6T-VoAbuVjW-9HQNYrSog&new=1",
+          "date": "2026-07-05",
+          "summary": "此时此刻,各种消息纷至沓来,你可能觉得自己正站在小径分叉的人生花园里,无限的可能性正在眼前徐徐展开,有些“选择困难”…… 祝你在豁然开朗处,见心中桃花源。 ——祝你自得、自在、自洽的复旦招生 2026年第一封 高考出分前夕 正十分忐忑时 你有没有收到过这封来自复旦的信? 从6月下旬高考出分前 到7月初志愿填报结束 从2020年第一封 “风里雨里,复旦在这里等",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "志愿",
+            "活动"
+          ]
+        },
+        {
+          "id": "4fe66e06a2c3ebdb",
+          "title": "复旦2026本科招生报考指南发布!一个真实的现在,可以开垦一万个美丽的未来",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DSo0wI2wWFyLu2EoN67Y2ebX1Jv04ZPjLQG9Pc47PBAJkOtEGoaJh8CuR2EPPmRw*liju-k*knlV8hWjPJ27UBo&new=1",
+          "date": "2026-06-28",
+          "summary": "6月的上海 蝉鸣初起,绿荫正浓 你所在的城市如何呢 合上笔盖的那一刻 新的旅程已在脚下铺展 我们有一本导览手册 想要递交给即将踏上旅程的你 翻开这本指南,你不必急于寻找答案——请先允许自己想象:一个比想象中更广阔的未来 可以是怎样的 2026年,复旦大学本科招生计划(点击查看2026复旦大学招生培养政策亮点)共4120人,较上一年增加300人,增量规模位居全",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "活动",
+            "通知"
+          ]
+        },
+        {
+          "id": "dcb7d37d4c70f239",
+          "title": "学在复旦 | 新闻学院",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DRgUiHwwATo1JphAMC0Gm6z8v44L4-csHMi-bw0xhGY7OPCev25e-3zCP*9cYRCjQ*H0h20fjJHomWONs4YLV*X&new=1",
+          "date": "2026-06-14",
+          "summary": "新闻学院 “复旦新闻馆,天下记者家”。作为中国赓续历史最悠久的新闻传播教育机构,复旦大学新闻学院始终坚持“好学力行”系铭,勇立潮头,作育英才,成就中国新闻传播教育的金字招牌。面向百年,学院守正创新,既厚植人文底蕴、夯实理论根基,又拥抱数智变革、推进交叉融合,着力培养有担当、有思想、有能力的新时代卓越新闻传播人才。欢迎报考复旦大学新闻学院,共书未来传媒新篇章,",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "学术",
+            "教务"
+          ]
+        },
+        {
+          "id": "327a8b17d7819584",
+          "title": "学在复旦 | 国际关系与公共事务学院",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DSwt5KWbzTqJtJsnd5tcWQynuHDQvvxsDppvIfJjtiqJUivxpRpoyFsfphRi59hL7IGcFp1W66yS0FOCwaiTUXW&new=1",
+          "date": "2026-06-13",
+          "summary": "国际关系与公共事务学院 世界一流的中国政治学与公共管理学,自有国家强盛之担当、人类和平之使命。学院以自主的拔尖创新人才培养体系为目标,在服务中国式现代化、国家治理和全球治理、中国特色大国外交、人类政治文明发展进步上,接续奋进,久久为功,为中国作为世界政治大国贡献来自复旦的力量。 ——院长 苏长和教授 网页:sirpa.fudan.edu.cn 邮箱:sirp",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "ed9502dcc47ed687",
+          "title": "@未来复旦人,复旦2026本科招生咨询线上联系方式请查收",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092388&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DSiZhQ9kexH-J1tyOtI*rdlpkmvGaH0UnyQDLfC7vTIHnf7mn3ip7dffWY9j7kNHNBVKSitKDFSw0jMrKWBuGG4&new=1",
+          "date": "2026-06-08",
+          "summary": "<p style=\"white-space: normal",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "校园"
+          ]
+        },
+        {
+          "id": "2bf443efc0195c05",
+          "title": "权威发布 | 复旦大学2026年招生章程",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092380&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DSV3aa*WD3bLbhy2nnZCis5B23LwGBLeAbzyDiGjFfo32AmS7XnHjrZk36sj1wjpXZ7nSJW-WePgC8hpyJD**FH&new=1",
+          "date": "2026-05-28",
+          "summary": "复旦大学是中国人自主创办的第一所高等院校,是国家教育部直属、教育部和上海市共建的综合性、研究型大学,是国家“双一流”建设高校之一。复旦大学上海医学院是中国人创办的第一所国立大学医学院,是我国唯一一所由教育部、国家卫生健康委员会、上海市人民政府共建托管的医学院。复旦大学坚持“国家意识、人文情怀、科学精神、专业素养、国际视野”的育人特色,以造就“能甄别、能建构、",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "学术",
+            "国际"
+          ]
+        },
+        {
+          "id": "4aac3cca0b8e90af",
+          "title": "权威发布 | 复旦大学2026年浙江省综合评价录取改革试点暨“三位一体”综合评价招生简章",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DT*H9PmYq-VB99LMD6UPFPJU4j*d2p50RjCQVe-ZCBF*gvkr7Cyrvz8HuFiDxGKHCu2fGYIB6aj9khMI7-F1kSS&new=1",
+          "date": "2026-05-13",
+          "summary": "为全面贯彻全国教育大会精神,贯彻落实党的教育方针,执行《国务院关于深化考试招生制度改革的实施意见》(国发〔2014〕35号)等文件精神,依据《浙江省深化高校考试招生制度综合改革试点方案》的具体要求,坚持立德树人,践行社会主义核心价值观,深化高校考试招生制度改革,经上级主管部门批准,我校2026年在浙江省继续实施综合评价录取改革试点与“三位一体”综合评价招生,",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "活动",
+            "教务"
+          ]
+        },
+        {
+          "id": "75fe06f1372e2176",
+          "title": "权威发布 | 复旦大学2026年上海市综合评价录取改革试点招生简章",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=w8szCn4B3A2Ff-8IkxwbUB5ycZaj7ulCYVDSvhwn7DTtohABm-XRW*tiliyV02hksZLAhGC5KBNZXQZzLXnUddc0r-SoYZYCCcl7LLSkxh5Y56mphMOVMC71IiU3nCb3&new=1",
+          "date": "2026-05-12",
+          "summary": "为全面贯彻全国教育大会精神,贯彻落实党的教育方针,执行《国务院关于深化考试招生制度改革的实施意见》(国发〔2014〕35号)等文件精神,依据《上海市深化高等学校考试招生综合改革实施方案》的具体要求,坚持立德树人,践行社会主义核心价值观,深化高校考试招生制度改革,经上级主管部门批准,我校2026年在上海市继续实施综合评价录取改革试点,探索与上海高考综合改革方案",
+          "tags": [
+            "复旦",
+            "招生",
+            "报考",
+            "活动",
+            "教务"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:44+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 2
+    },
+    {
+      "id": "fudan-qingzhi",
+      "name": "复旦团委青志",
+      "description": "共青团复旦大学委员会青年志愿者工作部，发布志愿招募、志愿纪实与青年志愿服务动态。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "志愿",
+        "青年"
+      ],
+      "articles": [
+        {
+          "id": "bfdd6be4a21fdaf4",
+          "title": "志愿招募·哲院繁星青志服务队 | 第二十期繁星支教项目",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497595&idx=1&sn=b2e4055be808a86fce2ca4a892d3dbab&chksm=c0f27fea6699713c161c4d0373e45296927b3363955a8d8d30246620f79175ec9060333078d8#rd",
+          "date": "2026-12-09",
+          "summary": "27冬季“繁星”支教项目开始招募，期待你的加入！",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动"
+          ]
+        },
+        {
+          "id": "a22c1f86894885c4",
+          "title": "志愿招募| “阿杰噜”支教团队 | 筑梦山野,心系远方",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497588&idx=1&sn=415145eede56993ca16651051133faaa&chksm=c02c164cc50bff9a23e1697aae8893a4d1d723ede470c6e17e64d9fc161cd5b57517f6db99de#rd",
+          "date": "2026-12-07",
+          "summary": "2027阿杰噜冬令营线下支教招新我们寻找愿意倾听、愿意陪伴的你加入这场跨越山海的双向奔赴共度一季成长旅程阿杰噜2027冬令营支教志愿者全校招募- 正式开启 -一.关于我们复旦大学“阿杰噜”乡村优质教育项目是上海至美公益基金会与复旦大学哲学学院于 2022 年 9 月共同发起建设的实践类公益项目,由上海紫江公益基金会提供资金支持。项目聚焦乡村儿童需求,以“线上",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "d0ceae76a61e67c9",
+          "title": "志愿同心·青春同行|2026年“12·5”国际志愿者日主题活动纪实",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497573&idx=1&sn=db72b2eb2b0869b497915931ee8519a6&chksm=c06694f81ccfa474f2badd4dc20de830f7c4703572825debfb71554510e46bc4da381a8f2a27#rd",
+          "date": "2026-12-05",
+          "summary": "志愿同心青春同行2026年“12·5”国际志愿者日主题活动纪实VOLUNTEER WORKS今天是第41个“国际志愿者日”,复旦大学青年志愿服务总队携手各二级青志队,在校园内举办“12·5”国际志愿者日线下志愿服务文化集市。20支志愿服务队伍齐聚一堂,以摊位展示、互动体验、便民服务的形式,让\"奉献、友爱、互助、进步\"的志愿精神在复旦校园中可感、可触、可参与,",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "国际"
+          ]
+        },
+        {
+          "id": "f8a8b2d338c4a1c7",
+          "title": "志愿招募·兴家青志队丨2027寒假支教招募:岭南书声,等你赴约!",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497568&idx=1&sn=ec024a23859f5897a8c6e66b1a2a2c18&chksm=c0e67a35871a3f9972c07213f413995e66e38187c20bd1440bcf506fa119d7546ef58176b76b#rd",
+          "date": "2026-12-03",
+          "summary": "兴小家，兴大家，兴国家！",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动"
+          ]
+        },
+        {
+          "id": "e5cbb61721f48ada",
+          "title": "青志招募丨第十八届复旦大学世界校友联谊会志愿者招募",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497555&idx=1&sn=274ee576eaaf9ecb5cf965c9e6bc0f30&chksm=c0a17f2a50c4354eb66ce646990ebadc5a20f879bea968a3b8b05c47dc020bb89279a90f09e1#rd",
+          "date": "2026-11-20",
+          "summary": "第十八届复旦大学世界校友联谊会志愿者招募青志招募智链全球,青创未来。当全球复旦人再度相聚,思想与智慧将在交流中碰撞,合作与创新将在相聚中生长。第十八届复旦大学世界校友联谊会即将启幕,现面向全校招募志愿者,诚邀热心公益、乐于奉献的复旦青年加入服务队伍,以认真细致的工作、热情周到的服务,为校友盛会保驾护航,展现复旦青年的青春风采!01活动简介“智链全球 青创未来",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "国际"
+          ]
+        },
+        {
+          "id": "a33971c7f8d55951",
+          "title": "青志招募 | 复旦大学第十一届乐跑赛志愿者招募",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497541&idx=1&sn=22dd6e05421b693497ec8287ecd064be&chksm=c0b0b5e05d970f28328161023a2a5c97949496ac2fabedb6c15c55043f50148d95d0f8125180#rd",
+          "date": "2026-11-14",
+          "summary": "运动季复旦大学第十一届乐跑赛志愿者招募释放的热情绘就拼搏的轨迹,奔跑的脚步踏出青春的节奏,挥洒的汗水闪耀拼搏的光芒,热烈的呐喊汇聚成爱的江河。在这收获的季节里,复旦大学第十一届乐跑赛即将激情开跑!现诚挚邀请充满热情与爱心的你加入志愿者行列,成为这场校园体育盛事中最温暖的风景线,共同见证速度与激情的碰撞!PART01复旦大学乐跑赛简介复旦大学乐跑赛事自2014",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "60df70244feba3fe",
+          "title": "青志招募 | 第十届“一带一路”与全球治理国际学术论坛志愿者招募",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247497533&idx=1&sn=8e245931387ef69c2c17dfbb1980903d&chksm=c07330a1c599d83dfb216f34d715f99359b233a54b4eb5df7c9e1f3a22578ceb363b3f288c64#rd",
+          "date": "2026-11-12",
+          "summary": "期待你的到来！",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "4b15e4c574dafe39",
+          "title": "志愿招募·哲院“繁星”青志服务队|第十八期“繁星”支教项目",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247496952&idx=1&sn=d2e0efe79d6bf8cd8f0fe46a2353542d&chksm=c0a24a2117ebd69b20db2c8c385a64b114507d3663269e0218402d465303e6b3b0fa7401a92e#rd",
+          "date": "2026-06-08",
+          "summary": "1了解我们“繁星”优质教育项目是一个聚焦随迁子女表达素养提升的服务学习项目,由上海至美公益基金会与复旦大学哲学学院联合发起,由紫江公益基金特别支持。从2022年春季在线上开展了第一期随迁子女表达素养提升项目以来,“繁星”已经走过了三年多的时间,服务了来自太阳花社区儿童服务中心、开鲁新村第一小学和闵行区民办塘湾小学的一百多位随迁子女,形成了逻辑辩论、情绪绘画以",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "be114bb327bc3ada",
+          "title": "志愿招募·哲院“繁星”青志服务队| 第十五期“繁星”支教项目",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247495037&idx=1&sn=8a8d8e419b40ddd0df606efabd240e7e&chksm=c014f2b3466b6976ee09543759d7c1ab12021b4fa7a5454f1c88a9f919a40f1e12f64fd5cdcf#rd",
+          "date": "2025-09-26",
+          "summary": "JOIN US寻找发光的你正在招募#2025秋繁星优质教育项目#你相信吗?每个孩子都是一颗独特的星星。你相信吗?我们可以拭去星辰上的尘埃,尝试去点亮一片星空。有许多颗星星等待着我们去擦亮。扫码填写招新问卷,加入秋季后备志愿者群~二维码失效请加微信:yangyimax050701项目背景XIANG MU BEI JING2025沈巷夏令营结营仪式上志愿者合影“",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动"
+          ]
+        },
+        {
+          "id": "f9afebaea2204e45",
+          "title": "青志交流 | “复旦×人大”青年志愿者组织交流会回顾——志愿引领成长,青年共启新程",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzkxNDYyNzY4Mw==&mid=2247494242&idx=1&sn=6f76386cd8e86dcbfd12e47510aeac08&chksm=c0334e2c6cf53f15f02feb88dc5d12b4db40279936fb1f7b9186ffbbed6cc3456940bf0b2b44#rd",
+          "date": "2025-04-19",
+          "summary": "2025年4月13日,复旦大学团委青年志愿者工作部(以下简称“复旦团委青志部”) 与中国人民大学青年志愿者协会(以下简称“人大青协”)联合举办了一场线上交流会暨联学共建活动。此次会议旨在促进两校在青年志愿服务领域的经验交流与合作,共同探索志愿服务的新模式与发展方向。理论学习会议伊始,人大青协研究规划部部门负责人丁予祺分享了“三向聚力”构建社区志愿服务新生态的",
+          "tags": [
+            "复旦",
+            "志愿",
+            "青年",
+            "活动",
+            "学术"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:45+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 3
+    },
+    {
+      "id": "fudan-tengfei",
+      "name": "复旦大学腾飞书院",
+      "description": "复旦大学腾飞书院官方公众号，面向工程技术大类，发布书院活动与成长支持信息。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "书院",
+        "工科"
+      ],
+      "articles": [
+        {
+          "id": "d4278284a5232a26",
+          "title": "26级新生辅导员采访活动回顾:圆满收官,定格温暖记忆",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qTAeYF6kdBPlfSckVQx2Z0iW34c4ZmXsfngm3gxXPqspii2CcFtiOWJvvzcfy-tgxPXPnor6zWObKzu0YlfZRHt&new=1",
+          "date": "2026-12-07",
+          "summary": "时光悄然走过 腾小飞们与辅导员的相伴已逾三月 这场新生辅导员采访活动 也即将画上圆满句号 听完辅导员们的心里话 大家是不是对他们多了几分真切认知 下面就让我们一同 重温活动中的那些温暖瞬间~ ↓ 点击图片跳转对应推送 ↓ ↓ 再来听听辅导员送给腾小飞们的一句话吧~ ↓ 26级集成电路1班辅导员 陈艾嘉 我觉得生活难免有不如人意的地方 但是我希望我们班的同学",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "69bdb71b85b33bf8",
+          "title": "研途拾遗丨学术挫折故事第二期来啦",
+          "link": "https://mp.weixin.qq.com/s?__biz=MjM5NzAzODg3MA==&mid=2651376341&idx=1&sn=0abfb8fd6b450ae627ed00c217497ca2&chksm=bc160b0e17b1aa045ab3e2fb3f8d7f4f4adb9b2fd4f613641f00de6717e316ef54c62117ae32#rd",
+          "date": "2026-12-03",
+          "summary": "“研途拾遗”第二期如约而至!自上一期发出后小编又收到了不少同学的宝贵经验分享这一回收集到的经验故事更加丰富多样看看哪一幕最让你感同身受~01之前调试π0.5模型(一种用于控制机器人的具身智能大模型),让机械臂抓取目标物体。前前后后抓了大概10086遍——次数是夸张,但是抓不到是真的!!我一度怀疑模型没看懂指令,也怀疑自己没看懂模型。直到翻查服务日志,发现了一",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "e2fadc5a88b3356e",
+          "title": "腾飞公示 | 腾飞书院第十五届学生自我管理委员会部长团名单公示",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qR56w2PLBUSxWAWvShMQJ9UloKQ*IDry*OwVR*tvdTURW0y3i2QNJOPqtp2WVBE4N7mDbBfP8OlfX8xF2dhZD92&new=1",
+          "date": "2026-11-11",
+          "summary": "腾飞书院第十五届学生自我管理委员会 部长团名单公示 综合事务中心 空秘书处空 部长 刘天羽 副部长 黄一俊 王李伟 张宸瑀 调研联络部 部长 龚至轩 副部长 黄筱婷 唐钰程 朱林霄 活动承创中心 公益实践部 部长 左林杰 副部长 陈良伟 黄入川 李子衿 张晓雪 文体生活部 部长 祁翊博 副部长 邹佳妤 周正坤 学生发展中心 学生拓展部 部长 崔欣阳 副部长",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "志愿",
+            "活动"
+          ]
+        },
+        {
+          "id": "9ed94f29ad322e43",
+          "title": "腾飞书院 | 腾飞九、十月活动总结",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qTbTbaDWxKi*a7GJ-VMcnfVqmNWDvnuyiyW8651rKzlH4bXynr2smiTyzWg43E6vGRBpMgPCHkceNwi9dqXFdxM&new=1",
+          "date": "2026-11-09",
+          "summary": "秋高气爽的九、十月里 腾飞书院自管会开展了 丰富多彩的书院活动 让我们回顾一下 这些精彩瞬间吧 ❖ 下面的飞跃课堂手把手教会了大家 如何从推送小白进阶为推送大神 获得了同学们的广泛好评 本次活动的关键词为学术 内容干货都让同学们受益良多 (点击图片查看对应活动) ❖ 以下是第十五期“书院-永平陪伴成长计划” 一场善意与知识的传递 因为学长学姐们无私的奉献 该",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "b1003a30d4916d4f",
+          "title": "腾飞换届 | 腾飞书院第十五届学生自我管理委员会部长团竞选公告",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qTlSyDN*rlW8LvgkkuY3dVpbmJhZqXctbNrib5d8KKITgDj9eXeDS4xT61GxgxV1xFrkbAZGJKDC3r7KZ1NCwhb&new=1",
+          "date": "2026-11-01",
+          "summary": "腾飞书院学生自我管理委员会是由学校党委领导、团委指导的学生组织,为书院学生提供了锻炼自己、发挥才能的广阔天地,建设了独特的腾飞文化。 新一届腾飞书院学生自我管理委员会的主席团已经诞生,崭新的腾飞书院即将启航。为了更好地开展腾飞书院自管会各项学生工作,推进腾飞书院文化建设,开展服务于书院师生的活动,腾飞书院现于腾飞书院本科生中竞聘腾飞书院第十五届学生自我管理委",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "活动",
+            "通知"
+          ]
+        },
+        {
+          "id": "581f7c6d4b00bf73",
+          "title": "腾飞回顾丨第十五届学生组织换届选聘大会圆满举办!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qS178DxxYOxXunTVp9VX0QbJ9ST6L1TpQ9QCzRC1Kdi4oBIokHU*Kj6Wr50cqeJBTVa9tjl2DqVplnbBAp28Dah&new=1",
+          "date": "2026-10-29",
+          "summary": "2026年10月27日下午,复旦大学腾飞书院第十五届学生自我管理委员会主席团选聘大会在复旦大学工会靳以剧场顺利举行。 出席本次大会的嘉宾有:腾飞书院院长陆昉老师、副院长沈一帆老师、专职导师钱松荣老师、导师工作负责人叶竞妍老师、学工组长王银飞老师。 PART.1 第十五届主席团换届选聘 十月底秋意渐浓,全体与会人员怀着热切的期待,共同迎接新一届主席团的选聘。下",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "6eacd254aed5d2ec",
+          "title": "期中辅导|腾飞书院通关指南已送达,请查收!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qRzEjvsmf6zchJHivTJuYB*eRNg3AOgtWiIWNXEnh19d1VkIyEldOI8ueq2mMeq6*poIwaljjmfMhI3GHBwjWex&new=1",
+          "date": "2026-10-28",
+          "summary": "亲爱的腾小飞们 秋意渐浓,学期过半 期中考试的脚步越来越近 你的复习进度条 加载到哪里了 是否有些定义 背得熟悉,用起来却无从下手 是否有些矩阵 算着算着,就偏离了正确答案 是否有些代码 改了又改,还是没能顺利运行 先别急着和难题死磕 你的期中通关指南,这就送达 为助力腾小飞们从容迎考 数学分析、线性代数、程序设计 三门课程的辅导老师已就位 带你梳理框架、拆",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "通知",
+            "教务"
+          ]
+        },
+        {
+          "id": "161ab87884238cd7",
+          "title": "腾飞公示 | 复旦大学腾飞书院第十五届学生自我管理委员会主席团换届选聘结果",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qRBy3HvWsQ3gBbYMS8-t1-zCDTn-OHvUBgrSF-bfZ1Ww0AETHxiqJfBKoT85dCT-e4u*hv*a8FhHrNaFXUxFn*3&new=1",
+          "date": "2026-10-27",
+          "summary": "2026年10月27日下午,复旦大学腾飞书院第十五届学生自我管理委员会主席团选聘大会在复旦大学工会北靳以剧场顺利举行。 经选聘展示、问答、评分等环节,最终产生腾飞书院第十五届学生自我管理委员会主席团成员名单,特此公示。 复旦大学腾飞书院 第十五届学生自我管理委员会主席团 (按姓氏拼音排序) 陈一航 杜霜蓥 刘俊彦 周一茗 本名单自2026年10月27日(周二",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "活动",
+            "通知"
+          ]
+        },
+        {
+          "id": "c8df35e48bb2034c",
+          "title": "绘梦腾飞 | 文创设计大赛投票开启",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qTE22vvyChcI3kRumnR0wOmHNbPsz*PLqzXnwtdrRpeAdR7tR1WZAMH8Nw41X5BcLJ-MtsgRsp4OYtzs5swFgFA&new=1",
+          "date": "2026-10-24",
+          "summary": "今年的文创大赛真可谓是 创意涌动、佳作云集 各种灵感在这里汇聚、生辉 带来了诸多让人眼前一亮的精彩设计 快走进这片创意天地 为你心仪的作品投票吧~ 温馨提示:投票通道二维码在文末! 作品展示 平面设计赛道 0 1 绯绯 本次创作以腾飞书院原有吉祥物“科科”为原型,将朱雀形象拟人化为亲切活泼的二次元角色“绯绯”,希望TA以新的形式陪伴大家。随后结合书院特色与日",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "活动",
+            "国际"
+          ]
+        },
+        {
+          "id": "e4750fb5f67d1c34",
+          "title": "腾飞公示 | 腾飞书院第十五届学生自我管理委员会主席团候选人公示",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092401&ver=7144&signature=bNhuZaQB4LuvBZY34Q3f0f1xryVUQM6vJ8y-KNBo6qQlU-7UtO5va8G5lpMbbfV*uTurJMfEguJXq-hag8HlfXQfC7TIheC50Ld*7CxDFR50uxq5w1BWzg7MmJ8jVLm*&new=1",
+          "date": "2026-10-22",
+          "summary": "根据《复旦大学腾飞书院第十五届学生自我管理委员会主席团选聘细则》,现公示以下名单: 腾飞书院第十五届 学生自我管理委员会主席团候选人 (排名以姓氏笔画为序) 刘俊彦 大数据学院2024级本科生 陈一航 计算与智能创新学院2024级本科生 杜霜蓥 生物医学工程与技术创新学院2024级本科生 周一茗 大数据学院2024级本科生 以上名单公示期为2026年10月2",
+          "tags": [
+            "复旦",
+            "书院",
+            "工科",
+            "通知",
+            "校园"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:45+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 4
+    },
+    {
+      "id": "fudan-jwc",
+      "name": "复旦大学教务处",
+      "description": "复旦大学教务处官方订阅号，发布选课、教学改革、培养方案与教务通知。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "教务",
+        "教学"
+      ],
+      "articles": [
+        {
+          "id": "5cb8e9ded19a1743",
+          "title": "云栖对话预告 | 如果老师被炼化成Skills,大学教育何去何从?",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247551652&idx=1&sn=7ece3c9e71f1ae59a0c0a5b556720293&chksm=ea8ad3377fd4d84805b6eac99f2214cd89c061a21794976c2ec154d3b30cd8c8bb8d00bed2f9#rd",
+          "date": "2026-11-30",
+          "summary": "关于云栖对话相辉学堂和学校未来学习中心智慧书房合作设立“云栖对话”主题活动,旨在邀请不同学科领域的专家、学者,通过对话、访谈、沙龙、工作坊等多种形式,打破专业壁垒,促进复旦大学各学科领域之间的思想碰撞与学术交流,构建深度互动的学术环境与生态,打造一个跨领域、跨学科、跨专业的学术活动品牌,引领学校和学堂学术交流的氛围。“云栖对话”主题活动重点面向相辉学堂学生,",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "招生",
+            "活动"
+          ]
+        },
+        {
+          "id": "18b71c5978350c15",
+          "title": "从一份策划案到一杯咖啡:复旦学子的“创新实践”学分这样炼成",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247551642&idx=1&sn=9c4791dabf91ec022a70dc843f6fe1bc&chksm=ea597cf62b90bb649e11a3733c77aea38f5720bcf3c6a44cf4f2818dda93cfa8aef11dff1cdf#rd",
+          "date": "2026-11-27",
+          "summary": "创新铸梦,实践真知为加快构建高质量拔尖人才培养体系,推进教育教学改革3.0,激发学生学术志趣与创新潜能,复旦大学于2024年春季学期开始试行“创新实践”学分认定工作,支持在高水平创新实践活动中取得优秀成果的本科生,申请认定“创新实践”学分,成绩记载为“A”。申请者中不乏复芏计划优秀课题、国家自然科学基金青年学生基础研究项目、挑战杯、中国国际大学生创新大赛及各",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "cbe29b2689c866ef",
+          "title": "通知丨2027年春季学期本科生选课即将开启",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=8Fhqu5wGasgsayMPytF9SZAvsPNjtMBX12mvpU9JHdsJC-g5uT4gDKO0zOdBtphxL5zGujK1K*SCkSgjwUOErG6e4AH30xvlywzhq78*HhnGHUSHGasXtbpotyMCP7ib&new=1",
+          "date": "2026-11-25",
+          "summary": "选课指南 2027年春季学期本科生选课即将开启, 一轮不用抢,记得要预选。 选课网址 https://xk.fudan.edu.cn 在规定时间内选课。 ✔ 为更顺畅地选课,建议各位同学于选课开放时段前 60 分钟登录统一身份认证,以便更好完成选课操作。 请同学们妥善保管并及时更新自己的选课密码,不要在任何非官方网站或 App 上登录有关选课的网站,以避免个",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "通知"
+          ]
+        },
+        {
+          "id": "9a68b351d42a8f6f",
+          "title": "推进教育教学改革3.0:系统、深入、有序、质量——2026年秋季学期第一次本科教学例会顺利召开",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=8Fhqu5wGasgsayMPytF9SZAvsPNjtMBX12mvpU9JHdvujwOJuVNrdVr14KU-1VDcGIkVR*RgCXJaZDAa4HnPY9lwazCwvh-RaXvznxU3bWR3GnuJGHVmhLPjmcJb*Hnn&new=1",
+          "date": "2026-09-18",
+          "summary": "Fudan University 9月17日下午,复旦大学2026年秋季学期第一次本科教育教学工作例会在邯郸校区艺术馆B1报告厅召开。会议由教务处处长林伟主持,教务处相关负责人、各本科教学单位教学分管领导参会。 会议围绕“推进教育教学改革3.0:系统、深入、有序、质量”为主题,部署新学期本科教育教学重点工作。林伟强调,要紧扣“系统、深入、有序、质量”四大关键",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "学术"
+          ]
+        },
+        {
+          "id": "f96445a3e98ae01a",
+          "title": "2026年新生问答丨选课和学习资源篇",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247549077&idx=2&sn=e16f773898c358d396ee78289f8a3227&chksm=eaf23d3c16ad05b648e7b3bfa3c4bfdad6979b75ae29d24a61d0b35278cddad3cae76a500ed6#rd",
+          "date": "2026-08-31",
+          "summary": "亲爱的新生同学们:初入复旦校园的你,是不是既兴奋又忐忑?你是否已经研究了前往各个教学楼的路线?你是否看过了三教的晨曦、光华楼的落日、相辉堂的夜色?你是否感受到“日月光华,旦复旦兮”的百廿传承?......对复旦的印象,是否如你所愿?9月1日,你将迎来复旦的首次“选课”,正式开启在复旦的求学之旅。本篇“新生问答”推送将为你解答在复旦如何进行选课?本科阶段要参加",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "学术",
+            "书院"
+          ]
+        },
+        {
+          "id": "9408e46acf95332c",
+          "title": "复旦大学相辉学堂2026级“智能科学与技术(脑科学与类脑智能融合方向)特色项目”选拔通知",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=8Fhqu5wGasgsayMPytF9SZAvsPNjtMBX12mvpU9JHdseyc-cEeut2p49LQn-ra*yeLFwMytCSN-AUU688*6y8h67593RznN*lGh56SdVLNxLIgDSTWVOQxucvwAMD7RH&new=1",
+          "date": "2026-08-28",
+          "summary": "NOTICE 为响应国家关于加强脑科学与类脑智能交叉领域拔尖创新人才培养的要求,作为复旦大学相辉学堂“香农计划”建设内容之一,相辉学堂启动“智能科学与技术(脑科学与类脑智能融合方向)特色项目”计划,旨在培养脑科学与类脑智能交叉领域的杰出人才。 项目介绍 Fudan University 01 背景介绍 脑科学与类脑智能是当前国际科技前沿和战略性新兴产业的关键",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "通知",
+            "国际"
+          ]
+        },
+        {
+          "id": "cb15ff4e3cf24825",
+          "title": "敲黑板丨2026年秋季学期选课即将开启",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=8Fhqu5wGasgsayMPytF9SZAvsPNjtMBX12mvpU9JHdt41wdN8*66fvrh5z*c2TYhIxR79OOD4S7VzPA-BHOSZcFdpdnShiHrn-prQJ2Rxd36w8jUtT4Kwo0nwCZHZuKM&new=1",
+          "date": "2026-05-27",
+          "summary": "选课指南 同学们,选课即将开启。 一轮不用抢,记得要预选。 下方内容,请仔细阅读 1 选课网址 https://xk.fudan.edu.cn 在规定时间内选课。 为更顺畅地选课,建议各位同学于选课开放时段前 60 分钟登录统一身份认证,以便更好完成选课操作。 请同学们妥善保管并及时更新自己的选课密码,不要在任何非官方网站或 App 上登录有关选课的网站,以",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "通知",
+            "阅读"
+          ]
+        },
+        {
+          "id": "764479305bd0c026",
+          "title": "互学互鉴促提升,携手共进谋发展 ——复旦大学复旦学院第一、第二党支部与苏州大学教务处、创新创业学院联合党支部开展联学活动",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247543615&idx=1&sn=7c46f45fce9dab69ec1cf49a351a0f33&chksm=eaee45d0008ba21936844b33820813a0a8399ad8076ce796f3d1327cfe49ea2998aa7455ee8c#rd",
+          "date": "2026-02-13",
+          "summary": "互学互鉴促提升·携手共进谋发展为扎实推进基层党组织共建共促,深化党建与业务融合互促,苏州大学教务处、创新创业学院联合党支部一行在一月底到访复旦大学,与复旦大学复旦学院第一、第二党支部共同开展“互学互鉴促提升,携手共进谋发展”联组学习活动。复旦大学教务处处长、复旦学院第一党支部书记林伟,苏州大学教务处、创新创业学院联合党支部书记方亮及双方支部党员参加活动,本次",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "9ea52c69c818ec81",
+          "title": "融通创新,培育未来丨复旦大学教务处2025年工作巡礼",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247542939&idx=1&sn=3bd9ef96b62ffadd86cd52c7908aa255&chksm=ea2fd20a1043156d030321958c34c1c76122341905cecfab8da011539661363ae35bdf11e778#rd",
+          "date": "2025-12-31",
+          "summary": "2025年,教务处深入学习贯彻党的二十届四中全会精神和习近平总书记重要贺信精神,紧密围绕中央关于教育、科技、人才一体化发展的战略部署,以《教育强国建设规划纲要(2024—2035年)》为指引,系统推进以多元融通、本研融通、招培用融通、教与学融通为特点的教育教学改革3.0,着力提升原始创新拔尖人才和交叉融合创新人才培养质量。深耕思政育人,构建“大思政”新格局不",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "538024b861c2421f",
+          "title": "2025复旦本科新生问答(五)丨书院学堂新成长",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247536173&idx=1&sn=7d3b86b1b0407b3bd20664b2c9f1039c&chksm=eaf4194bd256acfcabd26410506bbf8721af81409cee9913015ae34ac8fc925686c62ed9e1c8#rd",
+          "date": "2025-09-02",
+          "summary": "亲爱的新生同学们: 迎新日的喧闹与忙碌后,伴随新生周的开启,复旦学业生涯的帷幕被徐徐拉开。新鲜的FDUer,火热的红?活泼的橙?生机的绿?冷静的蓝?优雅的紫?还是稳重的黑?哪一个是属于你的代表色?书院和学堂独具复旦印记,衔接着课堂和生活。“书院学堂”篇将为你呈现那些独具特色的书院/学堂的活动/课程、优秀的导师……等待你深度参与,与导师、同学偕作偕行。 在我们",
+          "tags": [
+            "复旦",
+            "教务",
+            "教学",
+            "活动",
+            "书院"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:45+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 5
+    },
+    {
+      "id": "fudan-su",
+      "name": "复旦大学学生会",
+      "description": "复旦大学学生会官方公众号，发布校园活动、权益服务、招新与学生会工作动态。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "学生会",
+        "校园"
+      ],
+      "articles": [
+        {
+          "id": "3661edde8ce5e7a4",
+          "title": "2026-2027学年秋季学期丨复旦大学校院两级学生会组织召开联席会议暨第五十四次学生代表大会意见征询会",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5uk3TLjnP7Iq8zehJwjhwMzDanU2o4MX7mZHJygmuW2q9zRu-l7W8J41CFzrsbv92eiEEy0P5HKs6UAkG3*SGbr&new=1",
+          "date": "2026-10-20",
+          "summary": "2026年10月16日下午,2026-2027学年秋季学期复旦大学校院学生会组织联席会议暨复旦大学第五十四次学生代表大会意见征询会在邯郸校区叶耀珍楼302会议室顺利召开。 本次会议是复旦大学第五十四次学生代表大会筹备阶段的前置意见征询会议,主要围绕工作报告草案征求意见,并介绍后续相关工作安排。 会议伊始,杜昊同学代表第五十四次学生代表大会筹备工作组,对《复旦",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "6a982cabebae36c4",
+          "title": "聚光成炬,「会」启星河|复旦大学学生会2026秋季志愿者招募",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5toXhm57OgEqoC3EkMT7U0uzbpm4YEOToGfB2-QQDDl*goUx-vjyS2ym9mapeRP5icxeg5sCYuUci-Bwdh1*oM-&new=1",
+          "date": "2026-08-30",
+          "summary": "供稿:组织建设部 素材来源:校学生会各部门 排版:顾朋悦、王炳炎、赵颢文 校对:新媒体中心 审核:许慧楠、朱烁",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "志愿",
+            "活动"
+          ]
+        },
+        {
+          "id": "776a9aa172f3a5e9",
+          "title": "张江学生活动空间崭新登场!邀你来打卡!",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5vRfDTBTKmjIboBz0rZtGl8QJrvLublK1G5gdJZPDxSC60LzQTutoiLitQTO6Rheh9W8Bh16vocosMCMqJUcXk6&new=1",
+          "date": "2026-08-30",
+          "summary": "光华启新·智汇张江 经过精心修缮布置 位于张江生活组团1号楼的 光华小站、大家沙龙、青春长廊现已完工 全新学生活动空间崭新登场 复旦大学学生会、研究生会合力打造 「焕新+迎新」系列活动 欢迎同学们前来体验打卡! 01 光华小站 作为学生志愿服务枢纽 配置编号式自习桌椅 兼具志愿服务与学习研讨功能 组织学生常态化值班 承接志愿信息发布、咨询指引 02 大家沙龙",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "志愿",
+            "活动"
+          ]
+        },
+        {
+          "id": "0196eb7a6712e989",
+          "title": "新生攻略|与皮皮鸽一起,解锁学海新程",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5se9fz4jFiwh-HHE6-ReA*eX4vq5aQdtiAlGO*s4U*yx6FJwvy1C-qZF*Qc32-h8afbc-G4bxukyPnUrYuyo2Be&new=1",
+          "date": "2026-08-28",
+          "summary": "步入大学 学习翻开全新篇章 没有定点催响的闹钟 没有一成不变的路径 成长由你自主掌舵 跟着皮皮鸽 展开这份新生专属「学习攻略」 一览选课、自习、备考等独家指南 开启向内沉淀、向外拓展的学海新程! 第一站 校历 循着「校历」 把握学年的时间经纬 让前行更有章法 复旦大学2026-2027学年校历见下: 第二站 选课 「课表」是大学的微型图谱 得当排布、科学调和",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "活动",
+            "通知"
+          ]
+        },
+        {
+          "id": "93ea78cf328ff87a",
+          "title": "新生攻略|与皮皮鸽一起,掌握云端密匙",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797091902&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5vCCuXm7K7hTBTcUZYvtsmcA-Udh50MWL7HKAJNCZRSI1k5aFjI8co-IVzFO-vEpAQGzbHT59P3uBKtOS8XgyXk&new=1",
+          "date": "2026-08-27",
+          "summary": "欢迎登上复旦新生专列🚞 皮皮鸽已经在站台等候 列车缓缓启程 校园的谜题 等你逐一解锁 信息纷繁别乱阵脚 收好这份「云端站点手册」 跟着皮皮鸽穿梭每个角落 校园便利 一路伴你奔赴新生活✨ 第一站 复旦eCard 01 领取流程 Hot 微信搜索「复旦eCard」小程序,使用统一身份认证系统(UIS)的用户名及密码,即可完成虚拟校园卡登录。 02 常用技能 Ho",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "书院"
+          ]
+        },
+        {
+          "id": "5d6b10866836018d",
+          "title": "竞聘丨复旦大学学生会2026-2027学年第一学期部门负责人竞聘通知",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5u*S2uMsQdjpQSTiexCuJoxWAQt6qQ9hvl7OIjzNo4yM2kNghIpfCtdXryYX5bdwX3ioba1HC89yCoxaqbGDlCO&new=1",
+          "date": "2026-06-08",
+          "summary": "<section style=\"padding: 0px 8px;font-size: 14px;line-height: 1.8;letter-spacing: 1px;color: rgb(71, 71, 77);box-sizing: border-box;font-style: normal;font-weight: 400;text-align:",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "通知"
+          ]
+        },
+        {
+          "id": "fb60acd0f9c9a39a",
+          "title": "关于遴选复旦大学第五十四届学生会主席团候选人的通知",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5vHO5MPKDlF*MKQHk11uTZxFt7AO-akm90x5WZWd1W9752IfAUVJR8pTvzixzHEgR*RUVsjl1zVxGSL1j7PqKfE&new=1",
+          "date": "2026-06-08",
+          "summary": "<section style=\"font-size: 14px;letter-spacing: 1px;line-height: 1.8;padding: 0px 10px;color: rgb(71, 71, 77);box-sizing: border-box;font-style: normal;font-weight: 400;text-align:",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "通知"
+          ]
+        },
+        {
+          "id": "103aa17882ecb742",
+          "title": "薪火传新程,聚力启华章丨复旦大学学生会 2026 年春季学期集体学习大会顺利举行",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5vQdxivIlqQoIN6far4zn34vWh2y1cAsy8TXwAXWwPzNp3Ivyeb1CkXXoZ*qGME0JJmQ0Ao4BZpA8oAn6uAA3Ci&new=1",
+          "date": "2026-05-07",
+          "summary": "薪火传新程 聚力启华章 2025年4月25日,复旦大学学生会 春季学期集体学习大会在美国研究中心谢希德报告厅顺利举行。共青团复旦大学委员会副书记、校学生会秘书长刘佳锜老师,校学生会第五十一届主席团成员朱烁,以及复旦大学学生会全体工作人员出席了本次会议。本次会议由学生会主题教育部朱高安主持。 01 刘佳锜老师致辞 共青团复旦大学委员会副书记、校学生会秘书长刘佳",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "dc64858425c5b8fa",
+          "title": "校学生会、研究生会、社团骨干开展春季学期第一次集体学习及工作研讨",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5twjOLy2ycx-KQtVt6wOA6YFiiV6hTcJEOPxrhQGlfLzLVp9gXY2XvKV8GL0DtFR0b6xna45Pi7LbNTtXW3HKxs&new=1",
+          "date": "2026-03-14",
+          "summary": "2026年3月10日下午,校学生会、研究生会、校团委社团发展部学生骨干春季学期第一次集体学习及工作研讨会在邯郸校区叶耀珍楼光华多厅顺利召开。共青团复旦大学委员会副书记,校学生会、研究生会秘书长刘佳锜老师出席本次会议。 本次会议聚焦学习今年两会期间的「十五五」规划纲要(草案)、政府工作报告和领导讲话精神,传达学校春季工作会议精神,部署本年度学生会、研究生会、社",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "ed703ba4e704b71c",
+          "title": "升旗仪式丨弦歌不辍赓续荣光,奋楫笃行再启新程",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092395&ver=7144&signature=xWNY7D4FoVSodIg2KkaxxG9RgftJ7QZBzFRHlkrgz5uoMhTBFYwF0xm8ON1sihib9HjCW4PKqIYgbElV9gJYNjCLl52quz*2KE0nD6*qQQR5cqiKJOk2MgcBw3LxK69r&new=1",
+          "date": "2026-03-09",
+          "summary": "|升国旗 晨光初启,春意渐浓。学生会与研究生会全体成员齐聚于此,在庄严的五星红旗下共同宣告新一学期的奋斗征程扬帆起航。2026年3月9日上午7点,复旦大学2025—2026学年春季学期升旗仪式在邯郸校区国旗坪举行。 教师寄语,薪火相传 | 潘孝楠老师讲话 在飘扬鲜艳的五星红旗下,校团委书记潘孝楠老师勉励同学们,在新学年新学期以焕然一新的精神面貌、昂扬奋进的奋",
+          "tags": [
+            "复旦",
+            "学生会",
+            "校园",
+            "活动",
+            "学术"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:45+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 6
+    },
+    {
+      "id": "fudan-guohe",
+      "name": "复旦大学国际合作交流",
+      "description": "复旦大学国际合作交流官方公众号，发布国际交流、海外合作与来访活动信息。",
+      "avatar": "",
+      "feedUrl": "",
+      "rssSource": "manual",
+      "tags": [
+        "复旦",
+        "国际",
+        "交流"
+      ],
+      "articles": [
+        {
+          "id": "24d06073eb368135",
+          "title": "欧盟驻华大使卡斯帕·费尔德坎普一行来访我校",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498872&idx=1&sn=ba0787674cf1e3c896082d06157d4f24&chksm=c5cd125a96055c1e37d5369db73976f63235d80e29c93bb395cb67fb5eaa73dbc21529fe1246#rd",
+          "date": "2026-12-10",
+          "summary": "2026年12月4日下午,欧盟驻华大使卡斯帕·费尔德坎普(Caspar Veldkamp)一行到访我校。复旦大学副校长周磊教授会见大使一行。欧盟驻华代表团官员彭立凯、沈曼蒂随行来访,我校国合处、欧洲问题研究中心、国务学院、国际问题研究院、发展研究院的代表老师参加会见。 周磊副校长在欢迎辞中代表学校欢迎代表团一行,表示大使此次访问对于增进中欧相互理解与学术互信",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "ce2a40017474eb18",
+          "title": "U21 Collaborative Seed Fund and 30th Anniversary Award",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498872&idx=2&sn=ac5f5e317eb3c2710fca881b68f563f4&chksm=c53906feed84db4aae014ac53d3cbac89296d1b4352f0e4c0caac195ae141384e75fd516256d#rd",
+          "date": "2026-12-10",
+          "summary": "FUDAN UNIVERSITY / CALL FOR APPLICATIONSU21 Collaborative Seed Fundand 30th Anniversary Award2026/27 funding roundFudan Internal Application deadline: 4 January 2027. Fudan faculty",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流"
+          ]
+        },
+        {
+          "id": "e1e2ecc34d539c89",
+          "title": "印度阿育王大学创始人普拉玛特·拉杰·辛哈一行到访复旦",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498862&idx=1&sn=40b5eeb7f538883ea68d64b6498e30f7&chksm=c5c8456547c8a3663833d329cdf9cdf073d4aa10750679fc9e80339d01c7c5c35729d5602cbe#rd",
+          "date": "2026-12-09",
+          "summary": "12月4日,复旦大学副校长周磊会见印度阿育王大学创始人普拉玛特·拉杰·辛哈(Pramath Raj Sinha)一行。复旦大学南亚研究中心、计算与智能创新学院、国际合作与交流处等代表参加会见。 周磊代表学校对辛哈一行表示欢迎,表达了对阿育王大学的发展速度与集体慈善模式的赞赏。阿育王大学的跨学科博雅教育和扎实的研究架构使其成为复旦大学的天然合作伙伴,期待能与阿",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "8f71992c5bc568cf",
+          "title": "陈志敏副校长率团访问巴西、智利、新西兰",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=-9TIwwKs*6lI41qitMtSxxFwMiEPgJv1rAV4kDDugkuArxTagKGS2ygXhg6gqvRTNW4l9fAhplDELDrEF-JYpTq5XRg1S5l97KzyKDYqvi*pqGu9mUOjQql*H7WHuvm6&new=1",
+          "date": "2026-11-25",
+          "summary": "2026年11月9日至19日,复旦大学副校长陈志敏率团访问巴西、智利和新西兰,出席第八届复旦—拉美大学联盟(FLAUC)年会,先后访问圣保罗大学、坎皮纳斯州立大学、智利大学、智利天主教大学和奥克兰大学,与相关高校领导、院系和部门负责人举行会谈,并走访调研在巴中资企业。复旦发展研究院、国际关系与公共事务学院、国际传播与全球领导力学院、全球人工智能创新治理中心及",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "7b3b8d6a11c4f4b4",
+          "title": "复旦-布宜诺斯艾利斯大学学术交流项目",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498745&idx=3&sn=a7c0ebe24b5726c7cb7c1ae85b6e562f&chksm=c517bd1201b4a89140df5529bf8cae499f4835e39cdf2b4dcce71a6ff0d1a3f03599889c80d9#rd",
+          "date": "2026-11-25",
+          "summary": "基于复旦-布宜诺斯艾利斯大学(UBA)双边合作协议,为鼓励学术交流互访,推进两校教学合作与科研合作,现两校联合推出教师学术交流资助计划。 项目情况如下:1.访问期间可享UBA相应的生活津贴,最多10天;免费酒店住宿(含早餐)。其余费用将自行承担。2.校内申请日期:2026年12月1日-2027年5月1日。3.访问可选日期:2026年12月1日-2027年6月",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "学术",
+            "教务"
+          ]
+        },
+        {
+          "id": "a79d247de7cc71d8",
+          "title": "意大利威尼斯代表团访问复旦大学",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=-9TIwwKs*6lI41qitMtSxxFwMiEPgJv1rAV4kDDugkszqCiG0LjgkTJqUPxUEMdrKGoKwA2FGO4kWXcNITi0MsChOoakR4Jndvxpl3evhe7TcZm4s969HyPepISWfcNJ&new=1",
+          "date": "2026-10-29",
+          "summary": "10月22日上午,复旦大学党委书记裘新会见意大利驻华大使安博思(Massimo Ambrosetti)、意大利驻上海总领事安缇雅(Tiziana D’Angelo)、威尼斯市长西莫内·文图里尼(Simone Venturini)等一行。双方围绕深化校际合作、拓展人文交流、促进大学与城市产业联动等进行交流。复旦大学副校长陈志敏、威尼斯大学前校长李集雅(Tizi",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "2e67a20f84c03047",
+          "title": "复旦大学国际合作与交流处举办交流生排球活动",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498630&idx=2&sn=19b66dd35d5f42aa70b10228649ba1bb&chksm=c55e385b9c9d63c1a1493926e237529ba78f0a5b22425d785dbf0d9589d8257b8544869d054d#rd",
+          "date": "2026-10-29",
+          "summary": "2026年10月20日,为搭建各国交换生沟通的桥梁、丰富交换生在校生活,复旦大学国际合作与交流处在正大体育馆举办交换生联欢活动。活动伊始,校学生交流工作负责人林洁颖老师对远道而来的交换生们致以热烈欢迎,并向大家逐一介绍到场老师与现场工作人员。活力热身齐动起来正式比拼开始前,大家一同跟随引导做起集体热身操。舒展肢体、活动关节,简单欢快的动作带动全场,交换生们跟",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "校园"
+          ]
+        },
+        {
+          "id": "3472ae5f7177a209",
+          "title": "复旦—剑桥全球人文教师学术交流资助计划2026年度第二轮申请开放",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498603&idx=3&sn=2133f7f7aa35177f114ef53b75d07a64&chksm=c560690be9d5df847a904dc1f0afd1a36be12f51ee9f59d0a0585b4377904adbce8d75b59958#rd",
+          "date": "2026-10-27",
+          "summary": "基于全球人文合作项目,为鼓励人文学科学者互访,推进教学合作与科研合作,现面向我校教师开放全球人文教师学术交流资助计划2026年度第二轮申请。本轮计划拟遴选3名教师,其中2名赴剑桥大学开展学术交流,1名赴全球人文网络其他成员高校开展学术交流。其他可选成员高校包括:印度阿育王大学(Ashoka University)、黎巴嫩贝鲁特美国大学(American Un",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "72259255f521bc55",
+          "title": "复旦大学国际问题研究院代表团赴奥地利开展学术交流",
+          "link": "https://mp.weixin.qq.com/s?__biz=Mzk2NDc4MzgwOA==&mid=2247498228&idx=2&sn=988fd1d22ec42f7433999b5b2fb7f2ba&chksm=c5363f42a445bca56224c4cc95f31d7245c4b6e6c34a05f529190966da1db48e5ac4b8bbb50e#rd",
+          "date": "2026-09-03",
+          "summary": "2026年8月24日至26日,复旦大学国际问题研究院代表团(以下简称代表团)赴奥地利首都维也纳,开展了为期3天的密集学术交流与调研访问。此次访问旨在深化复旦大学与欧洲重要智库、学术机构及民间友好组织的对话,围绕中欧关系演变、全球秩序转型以及区域地缘政治等核心议题交换意见,并拓展未来合作网络。代表团由中欧关系研究中心副主任严少华率领,成员包括中欧关系研究中心主",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "活动",
+            "学术"
+          ]
+        },
+        {
+          "id": "5ed94fa6d8f89e5b",
+          "title": "巴基斯坦高等教育委员会代表团访问复旦大学",
+          "link": "https://mp.weixin.qq.com/s?src=11&timestamp=1797092520&ver=7144&signature=-9TIwwKs*6lI41qitMtSxxFwMiEPgJv1rAV4kDDugktlfoX-RyWkSxSwiRiS71JsmyA0cquGesM0mjv91lHvaYPejAFGvzd-O1Hfo5gjlf7i9avRGRz0XgyGfN4Ag8Rp&new=1",
+          "date": "2026-07-15",
+          "summary": "7月9日上午,巴基斯坦高等教育委员会主席尼亚兹·艾哈迈德·阿赫塔尔教授(Prof. Dr. Niaz Ahmad Akhtar)率7名巴基斯坦大学校长访问复旦大学。复旦大学党委书记裘新会见代表团一行。复旦副校长陈志敏,校长助理陈焱,国际合作与交流处处长卢丽安,外国留学生工作处处长苏葵,科学技术研究院产学研合作处处长李伟,以及复旦大学相关职能部门和院系代表与会",
+          "tags": [
+            "复旦",
+            "国际",
+            "交流",
+            "学术",
+            "校园"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-13T00:23:45+08:00",
+      "lastFetchStatus": "manual",
+      "fetchedCount": 0,
+      "order": 7
+    },
+    {
+      "id": "codewisdom",
+      "name": "CodeWisdom",
+      "description": "复旦大学智能化软件开发研究团队维护，分享代码大数据、智能化软件开发与学术界最新进展。",
+      "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6BpicDciboRtKxKYJ2DGpEzPPZ4Pgfu3ykfMnQwhMWJNeg/0",
+      "feedUrl": "https://wechat2rss.xlab.app/feed/4e361ed9f2258098a35e02a6b738d6e53107f8bb.xml",
+      "rssSource": "wechat2rss",
+      "tags": [
+        "复旦",
+        "软件工程",
+        "学术"
+      ],
+      "articles": [
+        {
+          "id": "59c71fa5d876fc9d",
+          "title": "PathAgent：面向复杂程序路径可行性分析的神经符号推理框架",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518250&idx=1&sn=b74d364011e7e429bd8b35159dd49faf",
+          "date": "2026-12-11",
+          "summary": "针对大型软件复杂路径分析的工作被NeurIPS 2026录用",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "技术"
+          ]
+        },
+        {
+          "id": "006c5ff5294dce0e",
+          "title": "专访复旦彭鑫：别被AI编程榜单带偏，复杂系统里“人是司令员”",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518179&idx=1&sn=f762e81a0e1d084f372daa9556beb6c8",
+          "date": "2026-12-06",
+          "summary": "彭鑫老师接受CSDN记者专访，畅谈面向真实场景的智能化开发能力评测",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "7b07f7be234981e1",
+          "title": "伟大的孤儿，溶入水中的盐——从刘润年度演讲看智能化软件的进与止",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518164&idx=1&sn=cceef1b894f20ac9f63ce123acc8aa81",
+          "date": "2026-11-29",
+          "summary": "AI 是伟大的孤儿，也是要溶进软件之水的盐；带着系统工程的清醒，谈智能化软件当何处进、何处止。",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "ada465574afecd35",
+          "title": "活动预告｜中国电科机器人产业实践",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518149&idx=1&sn=0b227725f1dcdb660707fdc81094d293",
+          "date": "2026-11-23",
+          "summary": "报告时间：2026年11月26日（周四）上午10:00-12:00",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "活动"
+          ]
+        },
+        {
+          "id": "d24005a71416b305",
+          "title": "彭鑫老师与董震老师将参加2026开源鸿蒙技术大会并作报告",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518137&idx=1&sn=afdb21f10716e7edc21b2b1a072d5367",
+          "date": "2026-11-20",
+          "summary": "2026年11月28日，南京扬子江国际会议中心，欢迎注册参会！",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "技术"
+          ]
+        },
+        {
+          "id": "980c15c6456453d3",
+          "title": "Linus Torvalds对AI参与Linux内核开发的态度演变分析",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518131&idx=1&sn=6ea388b80bb3d2a19fec0a3b3d73101c",
+          "date": "2026-11-17",
+          "summary": "Linus对于AI参与Linux内核开发的态度无疑是理解AI辅助开发能力的一大风向标，为此我们梳理分析了近几年他在这个问题上的态度转变过程，供大家参考！",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "be44d688b14816ff",
+          "title": "CCF软件大会2026｜Agent驱动的智能化软件架构与应用创新论坛成功召开",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518114&idx=1&sn=b3c5c1fd1629457c6e0beb5cc65216ef",
+          "date": "2026-11-14",
+          "summary": "2026 CCF中国软件大会“Agent驱动的智能化软件架构与应用创新论坛”成功召开！",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "活动"
+          ]
+        },
+        {
+          "id": "16c467ecf73350b1",
+          "title": "开源风险治理平台“伏羲”在Linux内核漏洞检测中取得重要进展，助力开源基础软件安全治理",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518108&idx=1&sn=c22f59996d53326874d1c33c3b90962c",
+          "date": "2026-11-12",
+          "summary": "如何更高效地发现 Linux 内核中的潜在漏洞？开源风险治理平台“伏羲”在 Linux 内核漏洞挖掘领域取得新进展，通过多样性引导的模糊测试技术 SyzDiversity，提升测试效率与漏洞发现能力。",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "安全"
+          ]
+        },
+        {
+          "id": "0442e4ccb518ef2f",
+          "title": "活动预告｜CodeWisdom软件智能化开发系列学术报告第21期：软件工程：敢问路在何方",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518087&idx=1&sn=116a05261de350601a99b21f68c57203",
+          "date": "2026-11-06",
+          "summary": "报告时间：2026年11月9日（周一）上午9:30",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "活动"
+          ]
+        },
+        {
+          "id": "c9727b101b350b8a",
+          "title": "FSE-IVR 2027:Call for Ideas, Visions and Reflections Papers",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518074&idx=1&sn=f5a8aacbae95f619ba2706e3e4429c95",
+          "date": "2026-11-01",
+          "summary": "Submission deadline: February 12, 2027",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术"
+          ]
+        },
+        {
+          "id": "d6533e53d73f850f",
+          "title": "面向Linux内核开发知识的大模型问答能力评测法 | jos佳文",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518049&idx=1&sn=1d770f8d6ae0be1fe8368ead4a0fca1d",
+          "date": "2026-10-26",
+          "summary": "欧闻毅, 吴毅坚, 黄宸一, 彭鑫：面向Linux内核开发知识的大模型问答能力评测法《软件学报》",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "254190f0e4bb93d5",
+          "title": "Agent驱动的智能化软件架构与应用创新论坛",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518044&idx=1&sn=3b391a0a42c92da4e51bbc3d03664470",
+          "date": "2026-10-25",
+          "summary": "2026 CCF中国软件大会“Agent驱动的智能化软件架构与应用创新论坛”将于11月8日上午在天津举行，敬请关注！",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "活动"
+          ]
+        },
+        {
+          "id": "89f3bd221c0fbea4",
+          "title": "AI抽走了成长的梯子，软件工程课该怎么教？",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518026&idx=1&sn=72fc9a56d02b301e218ed26a6031e66a",
+          "date": "2026-10-22",
+          "summary": "彭鑫老师关于智能化时代软件工程课程教学改革的一些探索和思考",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "f54c8bfcbda38a0f",
+          "title": "喜报｜CodeWisdom团队荣获第三届中国研究生操作系统开源创新大赛全国三等奖！",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518009&idx=2&sn=43c250bb595bd88c995a2874d860b233",
+          "date": "2026-10-21",
+          "summary": "CodeWisdom团队荣获第三届中国研究生操作系统开源创新大赛全国三等奖！",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术"
+          ]
+        },
+        {
+          "id": "55ed5f4d43b6a78b",
+          "title": "喜报｜CodeWisdom团队荣获第三届中国研究生操作系统开源创新大赛全国一等奖！",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518009&idx=1&sn=95c981d34d4a3f4a7e8e32ed424d0e14",
+          "date": "2026-10-21",
+          "summary": "CodeWisdom团队荣获第三届中国研究生操作系统开源创新大赛全国一等奖！",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术"
+          ]
+        },
+        {
+          "id": "c459c42c03bfff73",
+          "title": "智能化软件开发微访谈·第四十五期：面向AI4S的智能化软件平台及应用",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247517981&idx=1&sn=2cda734ca2d4994354f04383ec014b50",
+          "date": "2026-10-19",
+          "summary": "“面向AI4S的智能化软件平台及应用”微访谈汇编记录",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        },
+        {
+          "id": "1524b057632625a9",
+          "title": "智能化软件应用生态：范型变迁与工程化路径——第三十四期CCF秀湖会议 | CCCF精选",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247517754&idx=1&sn=d2bd99e1ac735160a98bd51ac6368464",
+          "date": "2026-10-17",
+          "summary": "分享一篇文章。",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "技术"
+          ]
+        },
+        {
+          "id": "857bbd1457eac9e8",
+          "title": "复旦大学计算与智能创新学院CodeWisdom团队两篇论文同时荣获ACM SIGSOFT杰出论文奖",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247517747&idx=1&sn=346957f186ade8ec062e4a2b38a63eef",
+          "date": "2026-10-15",
+          "summary": "CodeWisdom团队两篇论文荣获ISSTA2026 ACM SIGSOFT杰出论文奖。",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "校园"
+          ]
+        },
+        {
+          "id": "dba1b4a0726eaf4b",
+          "title": "观点报告：彭鑫 | 2026新时代高校计算机教学改革与创新交流会暨计算类学科作者大会",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247517734&idx=1&sn=035039952c911d2462696dc12c89273d",
+          "date": "2026-10-14",
+          "summary": "11月20-23日｜广东珠海，彭鑫老师将作观点报告《智能化时代软件工程课程教学改革探索》",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "校园"
+          ]
+        },
+        {
+          "id": "2ac98bca08135ba3",
+          "title": "活动预告｜智能化软件开发微访谈·第四十五期：面向AI4S的智能化软件平台及应用",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247517729&idx=1&sn=53555d4aa2d23453f01885e8a1b302f6",
+          "date": "2026-10-13",
+          "summary": "活动时间：2026年10月16日（周五）21:30-23:00",
+          "tags": [
+            "复旦",
+            "软件工程",
+            "学术",
+            "AI"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-12T23:41:43+08:00",
+      "lastFetchStatus": "ok",
+      "fetchedCount": 20,
+      "order": 8
+    },
+    {
+      "id": "fudan-baize",
+      "name": "复旦白泽战队",
+      "description": "复旦大学系统安全实验室学生为主成立的安全攻防战队，分享最新研究成果与安全攻防技巧。",
+      "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM7AKEqVbLnGmsm8XRs4QwA30jkPgsDO4UiaTSLw9qqPr4A/0",
+      "feedUrl": "https://wechat2rss.xlab.app/feed/882ec123376dc8e89d3c5f6ef4bd2fdd0af65465.xml",
+      "rssSource": "wechat2rss",
+      "tags": [
+        "复旦",
+        "网络安全",
+        "科研"
+      ],
+      "articles": [
+        {
+          "id": "3b3c8cb6ffc87f0a",
+          "title": "CCS’26 参会特辑｜白泽在海牙",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500565&idx=1&sn=3521602ec5d8cba5c0260c8332e5fb41",
+          "date": "2026-12-11",
+          "summary": "白泽er参加ACM CCS 2026",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研"
+          ]
+        },
+        {
+          "id": "7acca7df91565c96",
+          "title": "讲座预告 | 复旦白泽青年学者论坛系列活动第五期预告",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500564&idx=1&sn=f7caa4c9cd71aee08c3c1aac90a16247",
+          "date": "2026-12-10",
+          "summary": "复旦白泽青年学者活动论坛系列第五期来了！本期既邀请实验室同学分享开展的研究，也邀请企业校友嘉宾分享产业前沿洞察。欢迎大家踊跃报名！",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "学术"
+          ]
+        },
+        {
+          "id": "151f1262a422f7ad",
+          "title": "前程似锦｜白泽实验室2026年12月毕业祝福",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500502&idx=1&sn=c37ad186770b19778a81e8b57674bf74",
+          "date": "2026-12-08",
+          "summary": "祝贺白泽实验室2026年12月毕业批次同学顺利完成答辩！",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "学术"
+          ]
+        },
+        {
+          "id": "1debce9a7d3501fb",
+          "title": "你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+          "date": "2026-12-04",
+          "summary": "2026年10月21日，LiteLLM官方渠道分发了被植入恶意代码的1.107.0版本，攻击者利用一枚泄露后未被撤销的内部管理密钥，窃取GitHub身份、劫持发布流程，发布了投毒版本。恶意文件会随Python启动自动执行，收集模型API Key、云平台与开发者凭据。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "AI"
+          ]
+        },
+        {
+          "id": "c1f8efed6fb0dc86",
+          "title": "CCS'26丨BACAgent：基于访问控制策略推断的越权漏洞检测技术",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500397&idx=1&sn=3bfae99c496612ce9f93a2114b81c5c3",
+          "date": "2026-12-03",
+          "summary": "越权漏洞检测新进展。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "e165ea2c4d9e560c",
+          "title": "用AI“欺骗”AI：复旦大学与阿里安全联合提出的AIGC对抗验证码方案发表于安全顶刊IEEE TIFS",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500362&idx=1&sn=417a3a0919459076f43df2ee0000833d",
+          "date": "2026-11-26",
+          "summary": "黑产利用AI大规模破解验证码，如何反制？复旦与阿里联合提出AIGC对抗验证码方案，用AI“欺骗”AI。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "AI"
+          ]
+        },
+        {
+          "id": "04236b1d5ff67244",
+          "title": "人物访谈｜黄元敏：立足真实场景，追求学术研究落地价值",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500341&idx=1&sn=0344ae6bfe0c063b0dadda639541e0d1",
+          "date": "2026-11-24",
+          "summary": "访者简介 黄元敏，本科毕业于复旦大学，本科毕业时被保送至本校，是系统软件与安全实验室硕博连读生，师从张谧教授。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "31c479976607a808",
+          "title": "谷歌、微软新一代前沿模型首次采用复旦白泽数据集测评其网络安全能力",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500279&idx=1&sn=c58d1e3c3aba6247baa9612fc614d8a5",
+          "date": "2026-11-20",
+          "summary": "近日，谷歌与微软相继发布新一代前沿模型Gemini 4 Neon与MAI Cyber 2 Flash，两者均采用了复旦白泽团队和女娲实验室共同研发的AgentCyberRange（WebExploitBench）基准评估其网络安全能力。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "AI"
+          ]
+        },
+        {
+          "id": "f5350e39d0a8dc37",
+          "title": "首尔特辑 | 白泽PoC 2026 参会小记",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500218&idx=1&sn=12da220a9236d67a9253fdf8893e3034",
+          "date": "2026-11-19",
+          "summary": "2026 年 11 月 12 日至 13 日，国际知名安全会议 Power of Community（PoC）在韩国首尔举行。PoC 创办于 2006 年，是工业界与安全研究社区高度认可的国际安全会议，长期聚焦前沿攻防技术与真实安全实践。在本届会议上，白泽er参会并进行了相关技术分享。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "dfba37434d390ec3",
+          "title": "人物访谈｜黄元敏：立足真实场景，追求学术研究落地价值",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500201&idx=1&sn=8a806d2d6755cc9955e9c2eb66a5c58e",
+          "date": "2026-11-17",
+          "summary": "访者简介黄元敏，本科毕业于复旦大学，本科毕业时被保送至本校，是系统软件与安全实验室直博生，师从张谧教授。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "eefee70fc10f6e10",
+          "title": "人物访谈｜孙福特：深耕技术内核，探索系统安全深水区",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500178&idx=1&sn=dcfbe12f028826ed019ce49e33aec1f5",
+          "date": "2026-11-11",
+          "summary": "访者简介孙福特，高中曾获数学竞赛优异成绩，本科毕业时保送至复旦大学，是系统软件与安全实验室直博生",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "69b35b2c3fb7f9c2",
+          "title": "CCS 26 | 当越权能力开始“滚雪球”：移动应用标识交换背后的安全陷阱",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500158&idx=1&sn=cd86515d27817eb6e2267967d7e9d8c1",
+          "date": "2026-11-04",
+          "summary": "一次看似普通的用户主页访问，竟可能成为接管他人账号的起点？在一些移动应用中，一次查询获得的线索，可能成为下一次访问的入口。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "74aede60e208f4d2",
+          "title": "活动回顾 | 第四期复旦白泽青年学者论坛",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500146&idx=1&sn=beddce5a36f6af973cb348006dcd4568",
+          "date": "2026-10-31",
+          "summary": "10月30日，白泽顺利举办第四期复旦白泽青年学者论坛活动。本次活动聚焦客户端智能体安全和大模型时代AIGC水印，带来了一场前沿技术分享与交流讨论。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "AI"
+          ]
+        },
+        {
+          "id": "f009f78ec9f1cb51",
+          "title": "Security 26丨你看到的，可能不是文件真正的路径",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500120&idx=1&sn=ffb9f3b18a7c4fee0806e68ff67a70a5",
+          "date": "2026-10-29",
+          "summary": "同一条路径，不同编程语言却解析到了不同位置？复旦大学最新发表在USENIX Security 26上的论文系统性揭示了软链接相关接口的误解与误用。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "学术"
+          ]
+        },
+        {
+          "id": "b3008a57b4cb19a9",
+          "title": "讲座预告 | 复旦白泽青年学者论坛系列活动第四期预告",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500091&idx=1&sn=05d4c7dee128f72ed0b8fdfc1780a2bd",
+          "date": "2026-10-24",
+          "summary": "复旦白泽青年学者活动论坛系列第四期来了！本期将邀请实验室学长介绍大模型和智能体安全的技术前沿，并围绕技术发展展开研讨。欢迎大家踊跃报名！",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "AI"
+          ]
+        },
+        {
+          "id": "5b97e82f9365884a",
+          "title": "USENIX Security 2026 | 复旦大学 × 上海创智学院提出 MATE：用可编辑规则审计整条执行轨迹",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500085&idx=1&sn=0f6d5329a4823300c36eae1850db735a",
+          "date": "2026-10-23",
+          "summary": "我们与上海创智学院提出 MATE，将自然语言安全规则作为显式条件，与任务指令和 Agent 执行轨迹一起输入审计模型，在给出违规判断的同时输出风险类别与可核查的解释。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "安全"
+          ]
+        },
+        {
+          "id": "62d09e4abd60e55d",
+          "title": "Skill Trojan Horse：二进制文件实现隐蔽的恶意代码注入",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500084&idx=1&sn=428c6b2766b7e44efa5cf17307688dea",
+          "date": "2026-10-22",
+          "summary": "JADE发布SkillTrojan, 利用二进制文件的实现隐蔽的Skill恶意代码注入。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "技术"
+          ]
+        },
+        {
+          "id": "f318164f5230e687",
+          "title": "Security 26 | 小游戏里的广告， 为什么总能在“不该出现”的时候出现？",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500061&idx=1&sn=cce6a34a0774b12d87d8ed2c76717b04",
+          "date": "2026-10-21",
+          "summary": "合法接口也能被滥用，违规广告甚至会“躲避”审核？复旦大学与 vivo 联合研究揭示背后的秘密。",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "学术"
+          ]
+        },
+        {
+          "id": "8cba0248b95ae3f1",
+          "title": "Security 26参会特辑 | 相遇在巴尔的摩",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500048&idx=1&sn=b2d700779c8167dfd4e9253afa6d00e7",
+          "date": "2026-10-10",
+          "summary": "USENIX Security 2026共有7位白泽ers参与，为大家带来8篇论文报告~",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "学术"
+          ]
+        },
+        {
+          "id": "e2b2a04836d38ca4",
+          "title": "NDSS27｜“黑进”ChatGPT，发篇帖子可能就够了",
+          "link": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500021&idx=1&sn=0e8019111b37808c4493300afdb8dcc2",
+          "date": "2026-09-29",
+          "summary": "一顿外卖的钱，就能让 AI 在答案里替你打广告？",
+          "tags": [
+            "复旦",
+            "网络安全",
+            "科研",
+            "AI"
+          ]
+        }
+      ],
+      "lastFetchedAt": "2026-12-12T23:41:36+08:00",
+      "lastFetchStatus": "manual-fallback: <urlopen error _ssl.c:1129: The handshake operation timed out>",
+      "fetchedCount": 0,
+      "order": 9
+    }
+  ]
+}

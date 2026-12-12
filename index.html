@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2f7ad9">
+  <meta name="description" content="复旦生活：复旦大学公众号文章索引。只导航原文链接，不保存文章正文。">
+  <title>复旦生活 · 公众号文章索引</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f7ad9'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E复%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/config.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- 顶部蓝色区域：品牌 + 搜索 -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="复旦生活首页">
+        <span class="brand-seal" aria-hidden="true">复</span>
+        <span class="brand-copy">
+          <strong>复旦生活</strong>
+          <small>FUDAN LIFE</small>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="主要导航">
+        <a class="nav-link" href="#/" data-nav="home">公众号</a>
+        <button class="ai-trigger" id="aiTrigger" type="button" aria-label="AI 助手">
+          <span class="ai-spark" aria-hidden="true">✦</span>
+          <span>AI 助手</span>
+          <span class="ai-status-dot" id="aiStatusDot" aria-hidden="true"></span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="search-area">
+      <div class="search-shell" id="searchShell">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2" stroke-linecap="round"/></svg>
+        </span>
+        <label class="sr-only" for="globalSearch">搜索文章、摘要、公众号或标签</label>
+        <input id="globalSearch" type="search" placeholder="输入您想搜索的关键词" autocomplete="off" spellcheck="false" aria-controls="searchPanel" aria-expanded="false">
+        <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 7 10 10M17 7 7 17" stroke-linecap="round"/></svg>
+        </button>
+        <div class="scope-picker">
+          <label class="sr-only" for="searchScope">搜索范围</label>
+          <select id="searchScope" aria-label="搜索范围">
+            <option value="all">全站</option>
+          </select>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m8 10 4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <button class="search-submit" id="searchSubmit" type="button" aria-label="搜索">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2" stroke-linecap="round"/></svg>
+          <span>搜索</span>
+        </button>
+        <div class="search-panel" id="searchPanel" hidden></div>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#/">公众号</a>
+      <a href="#/search">全站搜索</a>
+      <button type="button" data-open-ai>AI 助手</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="loading-wrap" aria-live="polite" aria-busy="true">
+      <div class="loading-head"></div>
+      <div class="loading-grid">
+        <div class="loading-card"></div><div class="loading-card"></div><div class="loading-card"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footerUpdated">正在读取数据…</span>
+    <span>仅索引原文链接</span>
+  </footer>
+
+  <!-- AI 助手抽屉 -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="ai-drawer" id="aiDrawer" aria-label="AI 助手" aria-hidden="true">
+    <header class="drawer-head">
+      <div class="drawer-title">
+        <span class="drawer-orb" aria-hidden="true">✦</span>
+        <div>
+          <strong>AI 助手</strong>
+          <small id="aiModeLabel">基于公众号文章索引</small>
+        </div>
+      </div>
+      <div class="drawer-head-actions">
+        <button class="icon-button" id="aiClear" type="button" title="清空对话" aria-label="清空对话">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M9 7V5h6v2M7 7l1 12h8l1-12M10 11v5M14 11v5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-button" id="aiClose" type="button" title="关闭" aria-label="关闭 AI 助手">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 7 10 10M17 7 7 17" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="drawer-body">
+      <div class="ai-chat" id="aiChat" aria-live="polite"></div>
+
+      <details class="ai-settings" id="aiSettings">
+        <summary>
+          <span>模型设置</span>
+          <span class="settings-hint" id="aiSettingsHint">未配置</span>
+        </summary>
+        <div class="settings-body">
+          <p class="settings-note">检索在本站完成，仅把命中的标题与摘要交给模型整理。</p>
+          <label>
+            <span>API 地址（OpenAI 兼容）</span>
+            <input id="aiBaseUrl" type="url" placeholder="https://api.deepseek.com/chat/completions" autocomplete="off">
+          </label>
+          <label>
+            <span>模型名称</span>
+            <input id="aiModel" type="text" placeholder="deepseek-chat" autocomplete="off">
+          </label>
+          <label>
+            <span>API Key</span>
+            <input id="aiApiKey" type="password" placeholder="sk-…" autocomplete="off">
+          </label>
+          <div class="settings-actions">
+            <button class="button secondary small" id="aiSaveSettings" type="button">保存到本机</button>
+            <button class="button ghost small" id="aiClearSettings" type="button">清除</button>
+          </div>
+          <p class="settings-foot">Key 仅保存在当前浏览器。公开部署建议使用服务端环境变量。</p>
+        </div>
+      </details>
+    </div>
+
+    <form class="ai-composer" id="aiForm">
+      <label class="sr-only" for="aiInput">向 AI 助手提问</label>
+      <textarea id="aiInput" rows="1" placeholder="输入问题，例如：最近有什么讲座？" maxlength="1000"></textarea>
+      <button class="send-button" id="aiSend" type="submit" aria-label="发送">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 12 20 4l-5 16-4-6-7-2Z" stroke-linejoin="round"/><path d="m11 14 4-4" stroke-linecap="round"/></svg>
+      </button>
+      <p class="composer-note">基于本站已索引的文章，不读取微信正文</p>
+    </form>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
